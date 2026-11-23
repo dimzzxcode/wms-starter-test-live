@@ -1,0 +1,2447 @@
+[
+  {
+    "order_id": "SO-2611-0001",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:00:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0002",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:04:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 2
+      },
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0003",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:10:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0004",
+    "channel": "tiktok",
+    "status": "NEW",
+    "created_at": "2026-11-23T06:15:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0005",
+    "channel": "shopee",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T06:17:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0006",
+    "channel": "tiktok",
+    "status": "NEW",
+    "created_at": "2026-11-23T06:20:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0007",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:25:00+07:00",
+    "items": [
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0008",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:30:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 3
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0009",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:34:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0010",
+    "channel": "shopee",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T06:36:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0011",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T06:42:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0012",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:45:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0013",
+    "channel": "tiktok",
+    "status": "PICKING",
+    "created_at": "2026-11-23T06:48:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0014",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:52:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0015",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T06:56:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 3
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0016",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:01:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0017",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:07:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0018",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T07:09:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0019",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:12:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0020",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:18:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0021",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T07:22:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0022",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:26:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0023",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:31:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0024",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:34:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0025",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:38:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 3
+      },
+      {
+        "sku": "",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0026",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:41:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0027",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T07:45:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0028",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:51:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0029",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:54:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0030",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T07:59:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0031",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T08:01:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 3
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0032",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:05:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0033",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T08:11:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0034",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T08:13:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0035",
+    "channel": "shopee",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T08:19:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      },
+      {
+        "sku": "",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0036",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:22:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0037",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T08:25:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0038",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:28:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0039",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:35:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 3
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0040",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T08:36:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0041",
+    "channel": "tiktok",
+    "status": "NEW",
+    "created_at": "2026-11-23T08:43:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0042",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:46:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0043",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T08:49:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0044",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:52:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0045",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T08:59:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 2
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0046",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:02:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0047",
+    "channel": "shopee",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T09:04:00+07:00",
+    "items": [
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0048",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T09:08:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0049",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:14:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 3
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0050",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:16:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0051",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:22:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0052",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:24:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      },
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0053",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:28:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-99",
+        "product_name": "Serum Retinol 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0054",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:32:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0055",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T09:39:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0056",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:40:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 2
+      },
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-HAMPER",
+        "product_name": "Paket Hampers",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0057",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:45:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0058",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T09:48:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0059",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:55:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0060",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T09:59:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 3
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0061",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T10:03:00+07:00",
+    "items": [
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0062",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:04:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 2
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0063",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:09:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0064",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:13:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0065",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T10:17:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0066",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:22:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0067",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T10:25:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0068",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:31:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0069",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T10:33:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0070",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:38:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0071",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:40:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0072",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:45:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0073",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T10:48:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0074",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:53:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 2
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0075",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T10:57:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0076",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:00:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0077",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:04:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0078",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:10:00+07:00",
+    "items": [
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0079",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T11:15:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0080",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:16:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0081",
+    "channel": "tiktok",
+    "status": "PICKING",
+    "created_at": "2026-11-23T11:22:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0082",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T11:27:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0083",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T11:29:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 3
+      },
+      {
+        "sku": "BDL-HAMPER",
+        "product_name": "Paket Hampers",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0084",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:35:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0085",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:36:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0086",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:41:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 3
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0087",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:47:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0088",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T11:51:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0089",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:53:00+07:00",
+    "items": [
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0090",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T11:56:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0091",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T12:00:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 3
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0092",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:04:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0093",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:08:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0094",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:14:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0095",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:17:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0096",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:22:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0097",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:25:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0098",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:28:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-HAMPER",
+        "product_name": "Paket Hampers",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0099",
+    "channel": "shopee",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T12:33:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 2
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0100",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T12:38:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0101",
+    "channel": "tiktok",
+    "status": "NEW",
+    "created_at": "2026-11-23T12:42:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0102",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:46:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0103",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T12:49:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 2
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0104",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T12:53:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 3
+      },
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0105",
+    "channel": "shopee",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T12:58:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0106",
+    "channel": "tiktok",
+    "status": "PICKING",
+    "created_at": "2026-11-23T13:03:00+07:00",
+    "items": [
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0107",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:06:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 3
+      },
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0108",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:08:00+07:00",
+    "items": [
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 2
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-GLOW",
+        "product_name": "Paket Glowing",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0109",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:12:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0110",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:18:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 1
+      },
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 1
+      },
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0111",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:23:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0112",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:27:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0113",
+    "channel": "tiktok",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T13:31:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0114",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:33:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0115",
+    "channel": "lazada",
+    "status": "NEW",
+    "created_at": "2026-11-23T13:39:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 1
+      },
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0116",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:40:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0117",
+    "channel": "tiktok",
+    "status": "PICKING",
+    "created_at": "2026-11-23T13:46:00+07:00",
+    "items": [
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 2
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0118",
+    "channel": "lazada",
+    "status": "PICKING",
+    "created_at": "2026-11-23T13:48:00+07:00",
+    "items": [
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0119",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:52:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0120",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T13:57:00+07:00",
+    "items": [
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0121",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:02:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "KRM-02",
+        "product_name": "Krim Malam 30g",
+        "qty": 1
+      },
+      {
+        "sku": "BDL-HAMPER",
+        "product_name": "Paket Hampers",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0122",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:06:00+07:00",
+    "items": [
+      {
+        "sku": "KPI-01",
+        "product_name": "Kopi Rempah 200g",
+        "qty": 2
+      },
+      {
+        "sku": "KRM-01",
+        "product_name": "Krim Siang SPF30 30g",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0123",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:09:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "product_name": "Sabun Wajah 100ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0124",
+    "channel": "lazada",
+    "status": "CANCELLED",
+    "created_at": "2026-11-23T14:13:00+07:00",
+    "items": [
+      {
+        "sku": "JMU-02",
+        "product_name": "Jamu Masuk Angin 10 Sachet",
+        "qty": 1
+      },
+      {
+        "sku": "LTN-01",
+        "product_name": "Body Lotion 200ml",
+        "qty": 2
+      },
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0125",
+    "channel": "shopee",
+    "status": "PICKING",
+    "created_at": "2026-11-23T14:18:00+07:00",
+    "items": [
+      {
+        "sku": "TEH-01",
+        "product_name": "Teh Herbal 20 Kantong",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0126",
+    "channel": "lazada",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:22:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 1
+      },
+      {
+        "sku": "JMU-01",
+        "product_name": "Jamu Pegal Linu 10 Kapsul",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0127",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:25:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-01",
+        "product_name": "Serum Vitamin C 20ml",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0128",
+    "channel": "tiktok",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:30:00+07:00",
+    "items": [
+      {
+        "sku": "MNY-01",
+        "product_name": "Minyak Urut 60ml",
+        "qty": 3
+      },
+      {
+        "sku": "MDU-01",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 2
+      },
+      {
+        "sku": "BLS-01",
+        "product_name": "Balsem Hangat 20g",
+        "qty": 1
+      },
+      {
+        "sku": "",
+        "product_name": "Madu Hutan 250ml",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0129",
+    "channel": "shopee",
+    "status": "NEW",
+    "created_at": "2026-11-23T14:35:00+07:00",
+    "items": [
+      {
+        "sku": "TNR-01",
+        "product_name": "Toner Hydrating 100ml",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "SO-2611-0130",
+    "channel": "shopee",
+    "status": "APPROVED",
+    "created_at": "2026-11-23T14:37:00+07:00",
+    "items": [
+      {
+        "sku": "SRM-02",
+        "product_name": "Serum Niacinamide 20ml",
+        "qty": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "sku": "BDL-GLOW",
+    "nama": "Paket Glowing",
+    "isi": [
+      {
+        "sku": "TNR-01",
+        "qty": 2
+      },
+      {
+        "sku": "SBN-01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "sku": "BDL-HAMPER",
+    "nama": "Paket Hampers",
+    "isi": [
+      {
+        "sku": "SRM-01",
+        "qty": 1
+      },
+      {
+        "sku": "TEH-01",
+        "qty": 2
+      }
+    ]
+  }
+]

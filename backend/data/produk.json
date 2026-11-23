@@ -1,0 +1,86 @@
+[
+  {
+    "sku": "BLS-01",
+    "nama": "Balsem Hangat 20g",
+    "gudang": "Utama",
+    "rak": "UT-A01"
+  },
+  {
+    "sku": "JMU-01",
+    "nama": "Jamu Pegal Linu 10 Kapsul",
+    "gudang": "Utama",
+    "rak": "UT-B01"
+  },
+  {
+    "sku": "JMU-02",
+    "nama": "Jamu Masuk Angin 10 Sachet",
+    "gudang": "Utama",
+    "rak": "UT-A01"
+  },
+  {
+    "sku": "KPI-01",
+    "nama": "Kopi Rempah 200g",
+    "gudang": "Pangan",
+    "rak": "PG-A01"
+  },
+  {
+    "sku": "KRM-01",
+    "nama": "Krim Siang SPF30 30g",
+    "gudang": "Packing",
+    "rak": "PK-B03"
+  },
+  {
+    "sku": "KRM-02",
+    "nama": "Krim Malam 30g",
+    "gudang": "Packing",
+    "rak": "PK-A04"
+  },
+  {
+    "sku": "LTN-01",
+    "nama": "Body Lotion 200ml",
+    "gudang": "Packing",
+    "rak": "PK-B01"
+  },
+  {
+    "sku": "MDU-01",
+    "nama": "Madu Hutan 250ml",
+    "gudang": "Pangan",
+    "rak": "PG-A01"
+  },
+  {
+    "sku": "MNY-01",
+    "nama": "Minyak Urut 60ml",
+    "gudang": "Utama",
+    "rak": "UT-B01"
+  },
+  {
+    "sku": "SBN-01",
+    "nama": "Sabun Wajah 100ml",
+    "gudang": "Packing",
+    "rak": "PK-B04"
+  },
+  {
+    "sku": "SRM-01",
+    "nama": "Serum Vitamin C 20ml",
+    "gudang": "Packing",
+    "rak": "PK-A03"
+  },
+  {
+    "sku": "SRM-02",
+    "nama": "Serum Niacinamide 20ml",
+    "gudang": "Packing",
+    "rak": "PK-B04"
+  },
+  {
+    "sku": "TEH-01",
+    "nama": "Teh Herbal 20 Kantong",
+    "gudang": "Pangan",
+    "rak": "PG-A02"
+  },
+  {
+    "sku": "TNR-01",
+    "nama": "Toner Hydrating 100ml",
+    "gudang": "Packing",
+    "rak": "PK-A04"
+  }
+]
