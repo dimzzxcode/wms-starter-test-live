@@ -12,6 +12,7 @@ const menu = [
   { href: "/", label: "Beranda" },
   { href: "/produk", label: "Produk" },
   { href: "/pick-list", label: "Pick List" },
+  { href: "/pesanan", label: "Pesanan" },
 ];
 
 export default function RootLayout({ children }: { children: ReactNode }) {

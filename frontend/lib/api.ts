@@ -28,12 +28,13 @@ async function minta<T>(path: string, init?: RequestInit): Promise<T> {
   return body?.data as T;
 }
 
-export function apiGet<T>(path: string): Promise<T> {
-  return minta<T>(path);
+export function apiGet<T>(path: string, init?: Pick<RequestInit, "signal">): Promise<T> {
+  return minta<T>(path, init);
 }
 
-export function apiPost<T>(path: string, data?: unknown): Promise<T> {
+export function apiPost<T>(path: string, data?: unknown, init?: Pick<RequestInit, "signal">): Promise<T> {
   return minta<T>(path, {
+    ...init,
     method: "POST",
     headers: data === undefined ? undefined : { "Content-Type": "application/json" },
     body: data === undefined ? undefined : JSON.stringify(data),

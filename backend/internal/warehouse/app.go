@@ -13,6 +13,9 @@ import (
 	"wms-starter/internal/config"
 	"wms-starter/internal/httpx"
 	"wms-starter/internal/master"
+	"wms-starter/internal/pengambilan"
+	"wms-starter/internal/pesanan"
+	"wms-starter/internal/picklist"
 	"wms-starter/internal/produk"
 )
 
@@ -32,6 +35,10 @@ func NewApp(cfg config.Config, repo *master.Repository) *fiber.App {
 	produk.Daftarkan(app, produk.NewService(repo))
 
 	// Rute fitur baru didaftarkan di sini.
+	ambil := pengambilan.NewService(pesanan.NewClient(cfg.SumberURL))
+	pengambilan.Daftarkan(app, ambil)
+	// Pick list membaca lewat ambil, supaya pesanan yang sudah diambil tidak ikut.
+	picklist.Daftarkan(app, picklist.NewService(repo, ambil))
 
 	return app
 }
